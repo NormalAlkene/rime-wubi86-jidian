@@ -47,7 +47,7 @@ U盘	utel	20
 守岁	pfmq	10
 烤串	ofkk	30
 笑死	ttgq	10
-医保卡	awhh	10
+医保卡	awhh	20
 社保卡	pwhh	10
 烤肠	ofen	10
 螺蛳粉	jjow	10
@@ -64,7 +64,7 @@ U盘	utel	20
 结痂	xful	10
 无氧运动	frff	10
 有氧运动	drff	10
-有氧	dern	10
+有氧	dern	20
 无氧	fqrn	10
 无穷大	fpdd	10
 无穷小	fpih	10
@@ -72,7 +72,7 @@ U盘	utel	20
 炸货	otwx	10
 亲娘	usvy	10
 声线	fnxg	50
-惊悚	nyng	10
+惊悚	nyng	15
 静好	gevb	10
 岁月静好	megv	10
 买车	nulg	10
@@ -94,7 +94,6 @@ U盘	utel	20
 稍安勿躁	tpqk	10
 翻找	tora	10
 吱嘎	kfkd	10
-落格	aist	10
 热力图	rllt	10
 知书达理	tndg	10
 常亮	ipyp	10
@@ -135,13 +134,11 @@ U盘	utel	20
 微商	tmum	10
 主路	ygkh	10
 机动车道	sflu	10
-非机动车道	dsfu	10
 露营灯	faos	10
 贪吃蛇	wkjp	10
 玻璃水	ggii	10
 时好时坏	jvjf	10
 备付金	twqq	10
-神器	pykk	10
 微辣	tmug	10
 补漆	puis	10
 融创	gkwb	10
@@ -152,7 +149,7 @@ U盘	utel	20
 日抛	jjrv	10
 月抛	eerv	10
 半年抛	urrv	10
-取决于	bugf	10
+取决于	bugf	20
 游泳圈	iilu	10
 运动量	ffjg	10
 单页	ujdm	10
@@ -170,7 +167,7 @@ U盘	utel	20
 直射	fhtm	10
 水杯	iisg	10
 自研	thdg	10
-预判	cbud	10
+预判	cbud	20
 痛点	uchk	50
 绿钻	xvqh	10
 黄钻	amqh	10
@@ -203,7 +200,6 @@ U盘	utel	20
 垃圾袋	ffwa	10
 嚼劲	keca	10
 表头	geud	50
-下来了	ggbn	10
 猫眼螺	qhjl	10
 不负此行	gqht	10
 火龙果	odjs	10
@@ -230,14 +226,13 @@ U盘	utel	20
 沉底	ipyq	10
 犄角旮旯	tqvj	10
 控制台	rrck	50
-直辖市	flym	10
-飙车	ddlg	50
+直辖市	flym	20
+飙车	ddlg	10
 二货	fgwx	50
 下架	ghlk	10
 狼人杀	qwqs	10
 液位	iywu	50
 液面	iydm	50
-出风口	bmkk	10
 靠前	tfue	10
 褪去	pufc	20
 晒伤	jswt	10
@@ -250,7 +245,7 @@ U盘	utel	20
 夜黑风高	ylmy	10
 别着急	kuqv	20
 还完	gipf	20
-一副	gggk	10
+一副	gggk	20
 一副没见过世面的样子	ggib	10
 挨个	rcwh	20
 两圈	gmlu	20
@@ -276,7 +271,6 @@ U盘	utel	20
 饭铲	qnqu	10
 吃土	ktff	10
 耳坠	bgbw	20
-爱思助手	eler	10
 生命周期	twma	10
 轮滑鞋	liaf	10
 心怀坦荡	nnfa	20
@@ -289,8 +283,8 @@ U盘	utel	20
 人教版	wfth	20
 束腿	gkev	10
 绿牌	xvth	10
-潜行	iftf	10
-洗发水	inii	20
+潜行	iftf	30
+洗发水	inii	25
 使然	wgqd	20
 面无表情	dfgn	20
 大舌头	dtud	20
@@ -307,7 +301,6 @@ U盘	utel	20
 财宝	mfpg	10
 奥特曼	ttjl	20
 纸杯	xqsg	20
-苹果醋	ajsg	10
 苍蝇拍	ajrr	10
 男主角	lyqe	10
 女主角	vyqe	20
@@ -332,7 +325,6 @@ U盘	utel	20
 灯牌	osth	10
 回款	lkff	20
 前照灯	ujos	10
-文档云	ysfc	10
 奇奇怪怪	ddnn	10
 内镜	mwqu	10
 卡挡	hhri	10
@@ -386,16 +378,14 @@ U盘	utel	20
 嗅盐	ktfh	30
 旱厕	jfdm	10
 实话说	pyyu	10
-无以言表	fnyg	10
+无以言表	fnyg	20
 防空警报	bpar	10
 八爪鱼	wrqg	10
-朗姆酒	yvis	20
 搔首弄姿	rugu	10
 准驾	uwlk	10
 完完全全	ppww	10
 牛肉干	rmfg	20
 砂轮片	dlth	10
-受得了	etbn	20
 录音笔	vutt	20
 讲价	yfww	30
 骨传导	mwnf	20
@@ -416,7 +406,6 @@ U盘	utel	20
 燃气灶	orof	10
 得亏	tjfn	20
 燃油车	oilg	10
-德克士	tdfg	40
 暖气费	jrxj	40
 无事	fqgk	10
 有可能	dsce	10
@@ -429,12 +418,11 @@ U盘	utel	20
 钉子户	qbyn	10
 樟子松	sbsw	10
 凡尔赛	mqpf	10
-董监高	ajym	10
+董监高	ajym	9
 西安事变	spgy	10
-越来越多	fgfq	10
+越来越多	fgfq	20
 续命	xfwg	10
 奈斯	dfad	10
-大宝	ddpg	10
 脑残	eygq	10
 没见过世面的样子	imfb	10
 空气炸锅	proq	10
@@ -442,7 +430,7 @@ U盘	utel	20
 秋裤	topu	10
 转接头	lrud	10
 羊毛	udtf	10
-进销存	fqdh	10
+进销存	fqdh	9
 野路	jfkh	10
 体感	wsdg	10
 袭警	dxaq	10
@@ -481,10 +469,7 @@ UP主	upyg	20
 赛博	pffg	20
 普票	uosf	20
 专票	fnsf	20
-隆菲尔	baqi	20
-贝肯特	mhtr	10
 云平台	fgck	10
-八门神器	wupk	10
 杯垫	sgrv	10
 意想不到	usgg	20
 挺有	rtde	20
@@ -541,7 +526,7 @@ bilibili	bili	20
 尾椎	ntsw	20
 劫机	fcsm	10
 包养	qnud	10
-归属感	jndg	20
+归属感	jndg	25
 山贼	mmma	20
 挺香	rttj	20
 包夜	qnyw	20
@@ -581,33 +566,28 @@ bilibili	bili	20
 国际化	lbwx	10
 紧致	jcgc	10
 阶乘	bwtu	20
-家门口	pukk	20
 逛逛	qtqt	20
 看出来	rbgo	20
 脱敏	eutx	20
 白狐	rqqr	10
 吕子乔	kbtd	20
 单身狗	utqt	20
-学学	ipip	20
 非诚勿扰	dyqr	20
 脑回路	elkh	20
 小狗	ihqt	30
 一本	ggsg	20
 拼单	ruuj	10
 结构体	xsws	10
-磕磕碰碰	dddd	20
-广发	yynt	10
+广发	yynt	9
 倍率	wuyx	10
 单片机	utsm	20
 跨年	khrh	20
 隔夜菜	byae	10
 致深	gcip	10
-青青子衿	ggbp	10
-青青子衿，悠悠我心	ggbp	10
 聋哑人	dkww	10
 感染力	dilt	10
 西蓝花	saaw	10
-土豆丝	fgxx	10
+土豆丝	fgxx	20
 蒜苔	afac	20
 蒜薹	afaf	20
 蒜苗	afal	20
@@ -642,7 +622,7 @@ bilibili	bili	20
 进群	fjvt	10
 停运	wyfc	20
 共享单车	ayul	20
-裤裆	pupu	20
+裤裆	pupu	10
 文艺复兴	yati	20
 写错	pgqa	20
 德华	tfwx	10
@@ -693,7 +673,6 @@ bilibili	bili	20
 掌机	ipsm	10
 低功耗	wadi	20
 双模	ccsa	10
-等不及了	tgeb	10
 排线	rdxg	20
 王炸	ggot	10
 用户组	eyxe	10
@@ -710,7 +689,6 @@ bilibili	bili	20
 摆件	rlwr	10
 除冰	bwui	10
 新生儿	utqt	10
-夏雨荷	dfaw	10
 偷税漏税	wtit	10
 博眼球	fhgf	10
 货拉拉	wrru	10
@@ -724,7 +702,6 @@ bilibili	bili	20
 没必要	insv	10
 动不动	fgfc	10
 后槽牙	rsah	10
-百思不得其解	dlgq	10
 本地化	sfwx	20
 莓粉	atow	10
 相比之下	sxpg	10
@@ -747,7 +724,7 @@ bilibili	bili	20
 全键盘	wqte	20
 可不可以	sgsn	20
 时间线	juxg	20
-小脑	ihey	20
+小脑	ihey	10
 过山车	fmlg	20
 单人床	uwys	20
 短视频	tphi	10
@@ -802,7 +779,6 @@ bilibili	bili	20
 入坑	tyfy	10
 入局	tynn	10
 闪迪	uwmp	10
-走走	fhfh	20
 把子肉	rbmw	20
 开箱	gats	10
 童话镇	uyqf	10
@@ -835,7 +811,7 @@ bilibili	bili	20
 平衡车	gtlg	20
 盲道	ynut	10
 折纸	rrxq	10
-氢气	rnrn	20
+氢气	rnrn	25
 干锅	fgqk	10
 划动	ajfc	20
 续租	xfte	10
@@ -857,10 +833,9 @@ bilibili	bili	20
 团圆饭	llqn	10
 减速慢行	ugnt	10
 指套	rxdd	10
-甘蓝菜	aaae	10
 刺鼻	gmth	20
 汗液	ifiy	40
-出息	bmth	10
+出息	bmth	20
 抱死	rqgq	20
 缓动	xefc	10
 幸福感	fpdg	10
@@ -903,7 +878,6 @@ bilibili	bili	20
 社恐	pyam	10
 工位	aawu	10
 白噪音	rkuj	10
-有图有真相	dlds	10
 狗头	qtud	20
 口嗨	kkki	20
 抠搜	rarv	20
@@ -960,7 +934,6 @@ bilibili	bili	20
 坐地起价	wffw	20
 发饰	vqn	10
 自重力	ttlt	20
-贱兮兮	mwwg	10
 声光报警	fira	10
 导电胶	njeu	10
 端茶送水	uaui	10
@@ -978,7 +951,6 @@ bilibili	bili	20
 拼多多	rqqq	10
 等不及	tgey	20
 临额	jtpt	10
-老不死	fggq	10
 捂嘴	rgkh	10
 山航	mmte	10
 刮刮乐	ttqi	20
@@ -1014,7 +986,7 @@ bilibili	bili	20
 背刺	uxgm	10
 谈婚论嫁	yvyv	20
 布洛芬	diaw	20
-封禁	ffss	10
+封禁	ffss	20
 习近平	nrgu	10
 原厂	drdg	20
 牛血	rhtl	10
@@ -1083,7 +1055,7 @@ bilibili	bili	20
 蒸面	abdm	10
 柚子	smbb	20
 天差地别	gufk	10
-违和感	ftdg	20
+违和感	ftdg	25
 结结实实	xxpp	10
 服务端	etum	10
 挖耳勺	rbqy	10
@@ -1131,7 +1103,7 @@ bilibili	bili	20
 弹珠	xugr	10
 牛头	rhud	10
 半衰期	uyad	10
-狩猎	qtqt	10
+狩猎	qtqt	45
 推重比	rtxx	10
 领夹麦	wggt	10
 领夹	wygu	10
@@ -1156,7 +1128,6 @@ bilibili	bili	20
 生蚝	tgjt	10
 沙宣	iipg	10
 山竹	mmtt	20
-五笔码表助手	gtdr	10
 桥接	stru	20
 公钥	wcqe	10
 私钥	tcqe	10
@@ -1167,7 +1138,6 @@ bilibili	bili	20
 验孕	cweb	10
 懒人沙发	nwin	10
 摩斯	ysad	10
-死不了	ggbn	10
 螨虫	jajh	10
 宽高比	pyxx	20
 宽高	paym	20
@@ -1204,35 +1174,32 @@ bilibili	bili	20
 青藤	geae	10
 
 ## 软件开发
-伪类	wyod	10
+伪类	wyod	9
 外键	qhqv	10
 数据源	orid	10
 闪退	uwve	10
-保活	wkit	10
-码流	dciy	10
-天地图	gflt	10
+保活	wkit	9
+码流	dciy	9
 
 ## 物联网
 通断	ceon	10
-动环	fcgg	10
-声光报警器	firk	10
+动环	fcgg	9
+声光报警器	firk	9
 声光	fniq	10
-天诚	gdyd	10
-列头柜	gusa	10
+列头柜	gusa	9
 一体机	gwsm	10
-风机	mqsm	10
-恒湿机	nism	10
-烟感	oldg	10
+风机	mqsm	9
+恒湿机	nism	9
+烟感	oldg	9
 灯带	osgk	10
-密集架	pwlk	10
+密集架	pwlk	9
 机柜	smsa	10
-音柱	ujsy	10
-新风机	umsm	10
-漏水绳	iixk	10
+音柱	ujsy	9
+新风机	umsm	9
+漏水绳	iixk	9
 微模块	tsfn	50
-逆变器	uykk	10
-智图	tdlt	10
-暖通	jece	10
+逆变器	uykk	9
+暖通	jece	9
 
 ## 口语
 姐们	vewu	50
@@ -1243,25 +1210,24 @@ bilibili	bili	20
 
 ## 建筑
 角磨机	qysm	10
-三角钢	dqqm	20
+三角钢	dqqm	9
 红砖	xadf	10
 青砖	gedf	10
 
 ## 摄影
 定焦	pgwy	10
-全画幅	wgmh	10
-半画幅	ugmh	20
-视景窗	pjpw	10
+全画幅	wgmh	9
+半画幅	ugmh	9
+视景窗	pjpw	9
 套机	ddsm	10
-哈苏	kwal	10
 自提	thrj	20
 远焦	fqwg	20
-冷靴	uwaf	10
-热靴	rvaf	10
+冷靴	uwaf	9
+热靴	rvaf	9
 快拆	nnrr	20
-柔光罩	cilh	10
+柔光罩	cilh	9
 三脚架	delk	20
-柔光箱	cits	20
+柔光箱	cits	9
 长焦	tawy	10
 
 ## 食品
@@ -1269,5 +1235,4 @@ bilibili	bili	20
 拌饭	ruqn	20
 苦菊	adaq	20
 沙拉酱	iruq	20
-美乃滋	ueiu	20
 蛋黄酱	nauq	20

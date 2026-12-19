@@ -271,7 +271,7 @@ encoder:
 蒸烤	abof	10
 萨尔	abqi	10
 蒸锅	abqk	10
-蒸馏	abqn	10
+蒸馏	abqn	20
 菰	abr	5
 节后	abrg	10
 节操	abrk	10
@@ -8592,7 +8592,7 @@ B站	buh	10
 大嚷	ddky	10
 厣	ddl	5
 大罪	ddld	10
-大国	ddlg	10
+大国	ddlg	40
 大四	ddlh	10
 大加	ddlk	30
 大驾	ddlk	20
@@ -8646,7 +8646,7 @@ B站	buh	10
 大家	ddpe	10
 大赛	ddpf	20
 大宗	ddpf	10
-大写	ddpg	10
+大写	ddpg	40
 大军	ddpl	10
 大官	ddpn	10
 大灾	ddpo	10
@@ -9076,7 +9076,7 @@ B站	buh	10
 奔	dfaj	90
 逩	dfap	1
 三魂七魄	dfar	10
-龙井茶	dfaw	10
+龙井茶	dfaw	20
 瓠子	dfbb	10
 夺取	dfbc	10
 百无聊赖	dfbg	10
@@ -14829,7 +14829,7 @@ B站	buh	10
 云杉	fcse	10
 支票	fcsf	10
 支配	fcsg	10
-动机	fcsm	10
+动机	fcsm	20
 云林	fcss	10
 云梯	fcsu	10
 却要	fcsv	10
@@ -17366,7 +17366,7 @@ B站	buh	10
 过眼	fphv	10
 过	fpi	90
 过江	fpia	10
-过滤	fpih	10
+过滤	fpih	20
 过堂	fpip	10
 过激	fpir	10
 过河	fpis	10
@@ -18179,7 +18179,7 @@ B站	buh	10
 考据	ftrn	10
 老鬼	ftrq	10
 老手	ftrt	10
-考拉	ftru	10
+考拉	ftru	20
 专利权	ftsc	10
 教棒	ftsd	10
 教材	ftsf	10
@@ -20146,7 +20146,7 @@ B站	buh	10
 一下	gggh	10
 不死不活	gggi	10
 一天到晚	gggj	10
-一带	gggk	10
+一带	gggk	15
 一盏	gggl	10
 一再	gggm	20
 一两	gggm	10
@@ -21541,7 +21541,7 @@ B站	buh	10
 栆	gkwu	1
 逼人	gkww	20
 整人	gkww	10
-融化	gkwx	10
+融化	gkwx	20
 带领	gkwy	10
 一品红	gkxa	10
 束缚	gkxg	10
@@ -26704,7 +26704,7 @@ B站	buh	10
 浅淡	igio	10
 浅学	igip	20
 尝一尝	igip	10
-清酒	igis	10
+清酒	igis	20
 清洗	igit	10
 汪洋	igiu	10
 滞涩	igiv	10
@@ -26933,8 +26933,8 @@ B站	buh	10
 小腹	ihet	10
 小腿	ihev	10
 小脸	ihew	10
-涉及	ihey	20
-波及	ihey	10
+涉及	ihey	40
+波及	ihey	20
 波霸	ihfa	10
 波动	ihfc	10
 小城	ihfd	10
@@ -27089,7 +27089,7 @@ B站	buh	10
 小摊	ihrc	10
 小技	ihrf	10
 小兵	ihrg	10
-小看	ihrh	20
+小看	ihrh	30
 小牛	ihrh	10
 小气	ihrn	10
 小鬼	ihrq	10
@@ -31340,8 +31340,8 @@ B站	buh	10
 时慧	jfdh	10
 蠕	jfdj	90
 曘	jfdj	1
-里面	jfdm	20
-时而	jfdm	10
+里面	jfdm	50
+时而	jfdm	20
 黙	jfdo	1
 易地而处	jfdt	10
 时态	jfdy	10
@@ -48793,8 +48793,8 @@ B站	buh	10
 衴	pupq	1
 衬衫	pupu	30
 被褥	pupu	20
-裤衩	pupu	20
-襁褓	pupu	10
+裤衩	pupu	15
+襁褓	pupu	20
 被窝	pupw	20
 袕	pupw	1
 袉	pupx	1
@@ -58422,7 +58422,7 @@ B站	buh	10
 拍打	rrrs	10
 手把手	rrrt	40
 拍手	rrrt	30
-拍拖	rrrt	20
+拍拖	rrrt	15
 扳手	rrrt	20
 损兵折将	rrru	10
 白热	rrrv	10
@@ -80717,7 +80717,7 @@ T恤	tntl	10
 雂	wyny	1
 焦	wyo	90
 焦煤	wyoa	10
-含糊	wyod	10
+含糊	wyod	20
 停业	wyog	20
 鹪	wyog	5
 劁	wyoj	5
@@ -81017,7 +81017,7 @@ T恤	tntl	10
 售货	wywx	20
 念佛	wywx	10
 信念	wywy	60
-偏偏	wywy	60
+偏偏	wywy	55
 停住	wywy	50
 讐	wywy	1
 雔	wywy	1
@@ -81609,7 +81609,7 @@ T恤	tntl	10
 绪	xft	90
 贯彻	xfta	10
 结舌	xftd	10
-续航	xfte	10
+续航	xfte	20
 红地毯	xftf	10
 结算	xfth	10
 绪	xftj	90
@@ -81631,7 +81631,7 @@ T恤	tntl	10
 续借	xfwa	10
 绝无仅有	xfwd	10
 续传	xfwf	10
-结合	xfwg	10
+结合	xfwg	20
 续保	xfwk	20
 繬	xfwk	1
 纉	xfwm	1
@@ -85349,7 +85349,7 @@ T恤	tntl	10
 螤	yjjw	1
 裹足	yjkh	10
 齐唱	yjkj	10
-谩骂	yjkk	20
+谩骂	yjkk	15
 充电器	yjkk	30
 计时器	yjkk	20
 齐鸣	yjkq	10
@@ -87518,7 +87518,7 @@ T恤	tntl	10
 谢谢	ytyt	30
 旌旗	ytyt	20
 旖旎	ytyt	10
-话说	ytyu	10
+话说	ytyu	20
 施诊	ytyw	10
 放言	ytyy	10
 说	yu	90
