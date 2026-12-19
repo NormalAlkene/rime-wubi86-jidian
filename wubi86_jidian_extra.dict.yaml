@@ -4,7 +4,7 @@ note: "扩展词库"
 version: "2019-09-06"
 last_edit_time: "2020-04-19"
 dict_grouped: true # 词库管理应用识别：标记该码表为分组模式
-sort: original
+sort: by_weight
 # 码表的排序方式: by_weight 权重，original 原始顺序
 
 # 码表内容格式：字词 键码  权重 （中间是tab，不是空格）
@@ -12,901 +12,554 @@ sort: original
 # `##` 两个 # 开头的会被识别为分组名，其后跟的词条就是该组的内容
 
 ...
-## 汽车
-朗逸	yvqk
-验车	cwlg
-一汽	ggir
-一汽大众	gidw
-速腾	gkeu
-上汽	hhir
-上汽大众	hidw
-科三	tudg
-科二	tufg
-科一	tugg	100
-科四	tulh
-凌渡	ufiy
-迈腾	dneu
-自驾	thlk	20
-自驾游	tliy
-宝来	pggo
-手动挡	rfri
-新能源	ucid
-插电	rtjn
-混动	ijfc
-插混	rtij	100
-荣威	apdg
-哈弗	kwxj
-埃安	fcpv
-记录仪	yvwy	20
-好猫	vbqt
-欧拉	aqru
-帝豪	upyp
-名爵	qkel
-纯电	xgjn	100
-零跑	fwkh
-奥特能	ttce
-改款	ntff
-高配	ymsg
-低配	wqsg	100
-车商	lgum
-朗行	yvtf
-三厢	dgds
-行车记录仪	tlyw
-挡位	riwu	20
-自动挡	tfri
-防滑链	biql
-临牌	jtth
-加满	lkia
-内饰	mwqn
-车损	lgrk
-三者	dgft
-三者险	dfbw	100
-车标	lgsf
-全合成	wwdn
-底壳	yqfp
-点烟器	hokk
-区间测速	auig
-静电贴	gjmh
-高速费	ygxj
-过路费	fkxj
-途观	wtcm
-后备箱	rtts
-烧胎	oaec
-前刹	ueqs
-后刹	rgqs
-车展	lgna
-火花塞	oapf
-滤芯	ihan
-车缝	lgxt
-车机	lgsm
-断轴	onlm
-易捷	jqrg
-挪车	rvlg
-加油卡	lihh
-审车	pjlg
-侧方位	wywu	30
-倒车入库	wlty	20
-福特	pytr
-皮卡	hchh
-斯巴鲁	acqg
-后驱	rgca	20
-马自达	ctdp	20
-炸街	ottf
-四驱	lhca	20
-两驱	gmca	20
-两驱车	gclg	20
-四驱车	lclg	20
-小齿	ihhw
-比亚迪	xgmp
-乘联会	tbwf
-主驾	yglk
-副驾驶	glck
-主驾驶	ylck
-安全带	pwgk	30
-凯美瑞	mugm
-日系	jjtx	20
-德系	tftx	20
-兰博基尼	ufan	20
-自吸	thke	20
-涡轮增压	ilfd	20
-
-## 摩托车
-单盘	ujte
-双盘	ccte
-胎压	ecdf
-排量	rdjg	100
-护杠	rysa
-试戴	yafa
-降挡	btri
-挡把	rirc	20
-四缸	lhrm
-禁摩	ssys
-死亡摇摆	gyrr
-横风	samq	20
-酒驾	islk	20
-醉驾	sglk	20
-起车	fhlg	8
-起车架	fllk
-起车钉	flqs
-高架桥	ylst
-钻车缝	qlxt
-防御性驾驶	btnc
-姜戈	ugag
-
-## 王者荣耀
-黄忠	amkh
-太乙真人	dnfw
-蔡文姬	ayva
-虞姬	hava
-李元芳	sfay
-刘备	yjtl
-橘右京	sdyi
-安琪拉	pgru
-项羽	adnn
-甄姬	sfva
-扁鹊	ynaj
-赢政	yngh
-妲己	vjnn
-小乔	ihtd
-元歌	fqsk
-娜可露露	vsff
-典韦	mafn
-钟无艳	qfdh
-赵云	fhfc
-关羽	udnn
-杨戬	sngo
-露娜	fkvv
-兰陵王	ubgg
-程咬金	tkqq
-白起	rrfh
-牛魔	rhys
-亚瑟	gogg
-夏侯惇	dwny
-韩信	fjwy
-老夫子	ffbb
-宫本武藏	psga
-阿轲	bsls
-不知火舞	gtor
-武则天	gmgd
-王昭君	gjvt
-高渐离	yiyb
-东皇太一	ardg
-狄仁杰	qwso
-鲁班七号	qgak
-百里守约	djpx
-百里玄策	djyt
-上官婉儿	hpvq
-公孙离	wbyb
-马超	cnfh
-芈月	gjee
-干将莫邪	fuaa
-沈梦溪	isie
-盾山	rfmm
-蒙犽	apqt
-鲁班大师	qgdj
-云中君	fkvt
-盘古	tedg
-李信	sbwy
-伽罗	wllq
-司马懿	ncfp
-孙策	bitg
-米莱狄	oaqt
-狂铁	qtqr
-弈星	yojt
-裴擒虎	drha
-杨玉环	sggg
-明世隐	jabq
-梦奇	ssds
-苏烈	algq
-大乔	ddtd
-桑启	ccyn
-戈娅	agvg
-海月	itee
-莱西奥	astm
-司空震	npfd
-云樱	fcsm
-朵莉亚	mago
-海诺	itya
-金蝉	qqju
-云缨	fcxm
-艾琳	aqgs
-空空儿	ppqt
-蚩奼	bhvt
-元流之子	fipb
-六耳	uybg
-
-## 影视
-黑镜	lfqu
-夏洛特烦恼	ditn
-你好，李焕英	soam
-危情三日	qndj
-时间旅行者的妻子	juyb
-星际穿越	jbpf
-无敌破坏王	ftdg
-盗梦空间	uspu
-黑客帝国	lpul
-利刃出鞘	tvba
-电锯惊魂	jqnf
-阿凡达	bmdp
-切尔诺贝利	aqyt
-极盗者	suft
-王牌特工	gtta
-暮光之城	aipf
-狼嚎	qtky
-冰海陷落	uiba
-灰猎犬号	dqdk
-触不可及	qgse
-铁齿铜牙纪晓岚	qhqm
-纪晓岚	xjmm
-和珅	tkgj
-男人帮	lwdt
-莫娣	ajvu
-隐入烟尘	btoi
-西虹市首富	sjyp
-满江红	iixa	100
-武林外传	gsqw
-赤焰战场	fohf
-银河护卫队	qirb
-驯龙高手	cdyr
-血钻	tlqh
-疾速追杀	ugwq
-昆汀	jxis
-盖·里奇	ujds
-奥本海默	tsil
-生化危机	twqs
-钢铁侠	qqwg	20
-惊奇队长	ndbt
-哥斯拉	saru
-奇异博士	dnff
-绿巨人	xaww
-伸冤人	wpww
-变形金刚	ygqm
-鹊刀门	avuy	20
-海王	itgg	30
-功夫熊猫	afcq
-沈墨	iplf
-死神来了	gpgb
-死侍	gqwf	30
-五月槐花香	gest
-变相怪杰	ysns
-加勒比海盗	laxu
-漫长的季节	itra
-鱿鱼游戏	qqic
-天龙特攻队	gdtb
-罗曼蒂克消亡史	ljak
-敦刻尔克	yyqd
-谍影重重	yjtt
-满城尽带黄金甲	ifnl
-
-## 歌手
-谢春花	ydaw
-王贰浪	gaiy
-王筝	ggtq
-阿悄	bsni
-薛之谦	apyu
-张碧晨	xgjd
-那英	vfam
-王菲	ggad
-庆庆	ydyd
-周杰伦	msww
-陈粒	baou
-解忧邵帅	qnvj
-龙梅子	dsbb
-张峰奇	xmds
-莫艳琳	adgs
-陈雪凝	bfux
-李荣浩	sait
-陈慧娴	bdvu
-郑源	udid
-华晨宇	wjpg
-邓紫棋	chsa
-张蔷	xtaf
-王心凌	gnuf
-蔡依林	awss
-孙燕姿	bauq
-莫叫姐姐	akvv
-徐怀钰	tnqg
-姫神	vapy
-李玟	sbgy
-韩红	fjxa
-郭顶	ybsd
-麻园诗人	ylyw	20
-五月天	gegd
-毛不易	tgjq	30
-刘烨溦	yoim
-凤凰传奇	mmwd
-张杰	xtso	20
-筷子兄弟	tbku
-
-## 演员
-周韵	mfuj
-姜文	ugyy
-姜武	ugga
-舒淇	wfia
-赵薇	fhat
-葛优	ajwd
-甄子丹	sbmy
-李连杰	slso
-姚晨	vijd
-王珞丹	ggmy
-孙红雷	bxfl
-沙溢	iiiu
-张艺谋	xaya
-郭达	ybdp
-尹正	vtgh	20
-费翔	xjud
-周冬雨	mtfg
-宋丹丹	pmmy	20
-秦岚	dwmm	5
-于和伟	gtwf
-王子文	gbyy
-任素汐	wgiq
-范伟	aiwf
-倪妮	wvvn	20
-易烊千玺	jotq
-
-## 歌曲
-寄居蟹	pnqe
-斑马	gycn
-醉清风	simq
-借我	watr
-千千阙歌	ttus
-祝融	pygk
-
 ## 通用短语
-母胎	xgec
-旁通	upce
-延长线	ttxg	100
-困意	lsuj
-小笼包	itqn
-一泻千里	gitj
-夜猫	ywqt
-绿幕	xvaj
+母胎	xgec	10
+旁通	upce	10
+延长线	ttxg	50
+困意	lsuj	10
+小笼包	itqn	10
+一泻千里	gitj	10
+夜猫	ywqt	10
+绿幕	xvaj	10
 U盘	utel	20
-水基	iiad
-灭火器	gokk
-水基灭火器	iagk
-看一下	rggh
-毫安时	ypjf
-雷雳	flfd
-前叉	uecy
-随机数	bsov
-运存	fcdh
-后视	rgpy
-红轴	xalm
-青轴	gelm
-茶轴	awlm	100
-黑轴	lflm	100
-白轴	rrlm
-博主	fgyg
-德邦	tfdt
-楼道	sout	100
-懵逼	nagk
-滴滴	iuiu
-逢集	tdwy
-煎包	ueqn
-守岁	pfmq
+水基	iiad	10
+灭火器	gokk	10
+水基灭火器	iagk	10
+看一下	rggh	10
+毫安时	ypjf	10
+雷雳	flfd	10
+前叉	uecy	10
+随机数	bsov	10
+运存	fcdh	10
+后视	rgpy	10
+红轴	xalm	10
+青轴	gelm	10
+茶轴	awlm	50
+黑轴	lflm	50
+白轴	rrlm	10
+博主	fgyg	10
+德邦	tfdt	10
+楼道	sout	50
+懵逼	nagk	10
+滴滴	iuiu	10
+逢集	tdwy	10
+煎包	ueqn	10
+守岁	pfmq	10
 烤串	ofkk	30
-笑死	ttgq
-医保卡	awhh
-社保卡	pwhh
-烤肠	ofen
-螺蛳粉	jjow
-简简单单	ttuu
-竖版	jcth
-城东	fdai
-至亲	gcus
-生不如死	tgvg
-自理	thgj
-虚头巴脑	huce
-炸串	otkk
-顺风车	kmlg
-同款	mgff
-结痂	xful
-无氧运动	frff
-有氧运动	drff
-有氧	dern
-无氧	fqrn
-陀螺仪	bjwy
-无穷大	fpdd
-无穷小	fpih
-斗鸡眼	uchv
-炸货	otwx
-亲娘	usvy
-声线	fnxg	100
-惊悚	nyng
-静好	gevb
-岁月静好	megv
-买车	nulg
-卖车	fnlg
-广场舞	yfrl
-短链	tdql
-透明度	tjya
-充电线	yjxg
+笑死	ttgq	10
+医保卡	awhh	10
+社保卡	pwhh	10
+烤肠	ofen	10
+螺蛳粉	jjow	10
+简简单单	ttuu	10
+竖版	jcth	10
+城东	fdai	10
+至亲	gcus	10
+生不如死	tgvg	10
+自理	thgj	10
+虚头巴脑	huce	10
+炸串	otkk	10
+顺风车	kmlg	10
+同款	mgff	10
+结痂	xful	10
+无氧运动	frff	10
+有氧运动	drff	10
+有氧	dern	10
+无氧	fqrn	10
+无穷大	fpdd	10
+无穷小	fpih	10
+斗鸡眼	uchv	10
+炸货	otwx	10
+亲娘	usvy	10
+声线	fnxg	50
+惊悚	nyng	10
+静好	gevb	10
+岁月静好	megv	10
+买车	nulg	10
+卖车	fnlg	10
+广场舞	yfrl	10
+短链	tdql	10
+透明度	tjya	10
+充电线	yjxg	10
 也就是	byjg	20
-虚化	hawx
-亡命天涯	ywgi
-武士刀	gfvn
-电锯	jnqn
-手机卡	rshh
-占比	hkxx
-鬼压床	rdys
-纯音乐	xuqi
-美缝	ugxt
-稍安勿躁	tpqk
-翻找	tora
-吱嘎	kfkd
-落格	aist
-热力图	rllt
-知书达理	tndg
-常亮	ipyp
-浴火重生	iott
-沉得住气	itwr
-幸存者偏差	fdfu
-米粉节	ooab
-可可爱爱	ssee
-鼻血	thtl
-退朝	vefj
-方方面面	yydd
-榴莲	sqal
-正装	ghuf
-沙县小吃	ieik
-沙县	iieg
-中转站	kluh
-电竞椅	jusd
-电竞	jnuk
-床褥	yspu
-炒鸡	oicq
-氮气	rnrn
-操控台	rrck
-泡泡	iqiq
-邀请码	rydc
-布娃娃	dvvf
-副驾	gklk
-蛋炒饭	noqn
-双节棍	casj
-拉胯	rued	100
-莱芜	agaf
-莱钢	agqm
-方正	yygh
-泗水	ilii
-虾线	jgxg
-小红书	ixnn
-双截棍	cfsj
-电商	jnum
-微商	tmum
-主路	ygkh
-机动车道	sflu
-非机动车道	dsfu
-露营灯	faos
-贪吃蛇	wkjp
-玻璃水	ggii
-时好时坏	jvjf
-备付金	twqq
-神器	pykk
-微辣	tmug
-补漆	puis
-融创	gkwb
-融创茂	gwad
-人偶服	wweb
-合二为一	wfyg
-隐形眼镜	bghq
-日抛	jjrv
-月抛	eerv
-半年抛	urrv
-取决于	bugf
-游泳圈	iilu
-运动量	ffjg
-单页	ujdm
-道克	utdq
-金枕	qqsp
-金枕榴莲	qssa
-浓稠	iptm
-码率	dcyx
-看车	rhlg
-啫喱	kfkd
-啫喱水	kkii
-蜜瓜	pnrc
-鹿皮巾	yhmh
-风噪	mqkk
-直射	fhtm
-水杯	iisg
-自研	thdg
-预判	cbud
-痛点	uchk	100
-绿钻	xvqh
-黄钻	amqh
-黑钻	lfqh
-储物	wytr
-储物箱	wtts
-凉皮	uyhc
-凉面	uydm
-藤壶	aefp
-鸡毛掸子	ctrb
-采样率	esyx
+虚化	hawx	10
+亡命天涯	ywgi	10
+武士刀	gfvn	10
+电锯	jnqn	10
+手机卡	rshh	10
+占比	hkxx	10
+鬼压床	rdys	10
+纯音乐	xuqi	10
+美缝	ugxt	10
+稍安勿躁	tpqk	10
+翻找	tora	10
+吱嘎	kfkd	10
+落格	aist	10
+热力图	rllt	10
+知书达理	tndg	10
+常亮	ipyp	10
+浴火重生	iott	10
+沉得住气	itwr	10
+幸存者偏差	fdfu	10
+米粉节	ooab	10
+可可爱爱	ssee	10
+鼻血	thtl	10
+退朝	vefj	10
+方方面面	yydd	10
+榴莲	sqal	10
+正装	ghuf	10
+沙县小吃	ieik	10
+沙县	iieg	10
+中转站	kluh	10
+电竞椅	jusd	10
+电竞	jnuk	10
+床褥	yspu	10
+炒鸡	oicq	10
+氮气	rnrn	10
+操控台	rrck	10
+泡泡	iqiq	10
+邀请码	rydc	10
+布娃娃	dvvf	10
+副驾	gklk	10
+蛋炒饭	noqn	10
+双节棍	casj	10
+拉胯	rued	50
+莱芜	agaf	10
+莱钢	agqm	10
+方正	yygh	10
+泗水	ilii	10
+虾线	jgxg	10
+小红书	ixnn	10
+双截棍	cfsj	10
+电商	jnum	10
+微商	tmum	10
+主路	ygkh	10
+机动车道	sflu	10
+非机动车道	dsfu	10
+露营灯	faos	10
+贪吃蛇	wkjp	10
+玻璃水	ggii	10
+时好时坏	jvjf	10
+备付金	twqq	10
+神器	pykk	10
+微辣	tmug	10
+补漆	puis	10
+融创	gkwb	10
+融创茂	gwad	10
+人偶服	wweb	10
+合二为一	wfyg	10
+隐形眼镜	bghq	10
+日抛	jjrv	10
+月抛	eerv	10
+半年抛	urrv	10
+取决于	bugf	10
+游泳圈	iilu	10
+运动量	ffjg	10
+单页	ujdm	10
+道克	utdq	10
+金枕	qqsp	10
+金枕榴莲	qssa	10
+浓稠	iptm	10
+码率	dcyx	10
+看车	rhlg	10
+啫喱	kfkd	10
+啫喱水	kkii	10
+蜜瓜	pnrc	10
+鹿皮巾	yhmh	10
+风噪	mqkk	10
+直射	fhtm	10
+水杯	iisg	10
+自研	thdg	10
+预判	cbud	10
+痛点	uchk	50
+绿钻	xvqh	10
+黄钻	amqh	10
+黑钻	lfqh	10
+储物	wytr	10
+储物箱	wtts	10
+凉皮	uyhc	10
+凉面	uydm	10
+藤壶	aefp	10
+鸡毛掸子	ctrb	10
+采样率	esyx	10
 飚车	mqlg	10
-浓浓	ipip
-图床	ltys	100
-奔狼	dfqt
-补卡	puhh	100
-常开	ipga	100
-像是	wqjg	100
-定睛一看	phgr
-户口本	yksg	100
-笼布	tddm	100
-糯米粉	ooow	100
-全网	wgmq	100
-撬棒	rtsd	100
-如图所示	vlrf
-绿联	xvbu
-接头	ruud
-丑萌	nfaj
-点图	hklt
-垃圾袋	ffwa
-嚼劲	keca
-表头	geud	100
-下来了	ggbn
-猫眼螺	qhjl
-不负此行	gqht
-火龙果	odjs
-秒数	tiov
-群文件	vywr
-比心	xxny
-出生率	btyx
-偏光镜	wiqu	100
-夹片	guth
-片尾	thnt
-静下	gegh
-所处	rnth
-三条	dgts
-童心未泯	unfi	100
-从左到右	wdgd	100
-人民日报	wnjr
-戴眼镜	fhqu	100
-法线	ifxg
-℃	ijya
-℃	rbqa
-℃	rqya
-%RH	ijya
-行不行	tgtf	100
-磁吸	duke
-淀粉肠	ioen
-破壁机	dnsm	100
-自由职业者	tmbf	100
-沉底	ipyq
-犄角旮旯	tqvj
-控制台	rrck	100
-直辖市	flym
-飙车	ddlg	100
-二货	fgwx	100
-下架	ghlk
-狼人杀	qwqs
-液位	iywu	100
-液面	iydm	100
-出风口	bmkk	11
-靠前	tfue
-褪去	pufc	21
-晒伤	jswt
-盘库	teyl
-山河大学	midi
+浓浓	ipip	10
+图床	ltys	50
+奔狼	dfqt	10
+补卡	puhh	50
+常开	ipga	50
+像是	wqjg	50
+定睛一看	phgr	10
+户口本	yksg	50
+笼布	tddm	50
+糯米粉	ooow	50
+全网	wgmq	50
+撬棒	rtsd	50
+如图所示	vlrf	10
+绿联	xvbu	10
+接头	ruud	10
+丑萌	nfaj	10
+点图	hklt	10
+垃圾袋	ffwa	10
+嚼劲	keca	10
+表头	geud	50
+下来了	ggbn	10
+猫眼螺	qhjl	10
+不负此行	gqht	10
+火龙果	odjs	10
+秒数	tiov	10
+群文件	vywr	10
+比心	xxny	10
+出生率	btyx	10
+偏光镜	wiqu	50
+夹片	guth	10
+片尾	thnt	10
+静下	gegh	10
+所处	rnth	10
+三条	dgts	10
+童心未泯	unfi	50
+从左到右	wdgd	50
+人民日报	wnjr	10
+戴眼镜	fhqu	50
+法线	ifxg	10
+行不行	tgtf	50
+磁吸	duke	10
+淀粉肠	ioen	10
+破壁机	dnsm	50
+自由职业者	tmbf	50
+沉底	ipyq	10
+犄角旮旯	tqvj	10
+控制台	rrck	50
+直辖市	flym	10
+飙车	ddlg	50
+二货	fgwx	50
+下架	ghlk	10
+狼人杀	qwqs	10
+液位	iywu	50
+液面	iydm	50
+出风口	bmkk	10
+靠前	tfue	10
+褪去	pufc	20
+晒伤	jswt	10
+盘库	teyl	10
+山河大学	midi	10
 烟味	olkf	20
-研磨剂	dyyj
-尼玛	nxgc
-非死即残	dgvg
-夜黑风高	ylmy
+研磨剂	dyyj	10
+尼玛	nxgc	10
+非死即残	dgvg	10
+夜黑风高	ylmy	10
 别着急	kuqv	20
 还完	gipf	20
-一副	gggk
-一副没见过世面的样子	ggib
+一副	gggk	10
+一副没见过世面的样子	ggib	10
 挨个	rcwh	20
 两圈	gmlu	20
 物业费	toxj	20
 嫌累	vulx	20
 回滚	lkiu	30
-弧角	xrqe
-自愈	thwg
-常去	ipfc
+弧角	xrqe	10
+自愈	thwg	10
+常去	ipfc	10
 陪跑	bukh	20
-小爱	ihep
-小爱同学	iemi
-天猫精灵	gqov
-床头灯	yuos
-体重秤	wttg
-折叠椅	rcsd
-篮球鞋	tgaf
-指甲刀	rlvn
-自充气	tyrn
-熨烫机	nism
-甜甜圈	ttlu
-每帧	txmh
-饭铲	qnqu
-吃土	ktff
+小爱	ihep	10
+小爱同学	iemi	10
+天猫精灵	gqov	10
+床头灯	yuos	10
+体重秤	wttg	10
+折叠椅	rcsd	10
+篮球鞋	tgaf	10
+指甲刀	rlvn	10
+自充气	tyrn	10
+熨烫机	nism	10
+甜甜圈	ttlu	10
+每帧	txmh	10
+饭铲	qnqu	10
+吃土	ktff	10
 耳坠	bgbw	20
-爱思助手	eler
-生命周期	twma
-轮滑鞋	liaf
+爱思助手	eler	10
+生命周期	twma	10
+轮滑鞋	liaf	10
 心怀坦荡	nnfa	20
-心怀	nyng	19
+心怀	nyng	10
 补胎	puec	20
 微软雅黑	tlal	20
 苹方	agyy	20
-团建	lfvf
-助眠	eghn
+团建	lfvf	10
+助眠	eghn	10
 人教版	wfth	20
-束腿	gkev
-绿牌	xvth
-潜行	iftf	19
-洗发水	inii	29
-使然	wgqd	29
+束腿	gkev	10
+绿牌	xvth	10
+潜行	iftf	10
+洗发水	inii	20
+使然	wgqd	20
 面无表情	dfgn	20
 大舌头	dtud	20
-鸡皮	cqhc
-摆拍	rlrr
-握把	rnrc
-汉服	iceb
-找对象	rcqj
+鸡皮	cqhc	10
+摆拍	rlrr	10
+握把	rnrc	10
+汉服	iceb	10
+找对象	rcqj	10
 谈恋爱	yyep	20
 车友	lgdc	20
-好点儿	vhqt
+好点儿	vhqt	10
 好点	vbhk	20
-面食	dmwy
-财宝	mfpg
+面食	dmwy	10
+财宝	mfpg	10
 奥特曼	ttjl	20
 纸杯	xqsg	20
-苹果醋	ajsg
-苍蝇拍	ajrr
-男主角	lyqe
+苹果醋	ajsg	10
+苍蝇拍	ajrr	10
+男主角	lyqe	10
 女主角	vyqe	20
-云图	fclt	5
-可喜可贺	sfsl
-诚不欺我	ygat
+云图	fclt	10
+可喜可贺	sfsl	10
+诚不欺我	ygat	10
 束口	gkkk	20
-清漆	igis
-分瓶	wvua
+清漆	igis	10
+分瓶	wvua	10
 水泥地	iifb	20
-树洞	scim
-汽修	irwh
-木床	ssys
-践行	khtf	29
+树洞	scim	10
+汽修	irwh	10
+木床	ssys	10
+践行	khtf	20
 炸裂	otgq	20
-飞机杯	nssg
-负显	qmjo
-逆天	ubgd
+飞机杯	nssg	10
+负显	qmjo	10
+逆天	ubgd	10
 地形图	fglt	20
-收件人	nwww
-远焦	fqwy	19
-灯牌	osth
+收件人	nwww	10
+远焦	fqwy	10
+灯牌	osth	10
 回款	lkff	20
-前照灯	ujos
-文档云	ysfc	9
-奇奇怪怪	ddnn	9
-内镜	mwqu
-卡挡	hhri
+前照灯	ujos	10
+文档云	ysfc	10
+奇奇怪怪	ddnn	10
+内镜	mwqu	10
+卡挡	hhri	10
 头型	udga	20
 湿滑	ijim	20
-美音	uguj	9
+美音	uguj	10
 截机	fasm	20
-打赏	rsip
+打赏	rsip	10
 碎屏	dynu	20
-疯跑	umkh
-潘多拉	iqru
+疯跑	umkh	10
+潘多拉	iqru	10
 心结	nyxf	20
 憋死	umgq	20
 天人两隔	gwgb	20
-心存	nydh	9
+心存	nydh	10
 愁死	togq	20
-相当于	sigf
+相当于	sigf	10
 宅家	ptpe	20
 示廓灯	fyos	20
 外镜	qhqu	20
-换挡	rqri
+换挡	rqri	10
 乱葬冢	tape	20
 静置	gelf	20
 声呐	fnkm	20
 个性化	wnwx	20
 调头	ymud	20
-电镐	jnqy
-候选框	wtsa
+电镐	jnqy	10
+候选框	wtsa	10
 磨片	ysth	20
 借过	wafp	20
-悉知	totd
+悉知	totd	10
 不拘小节	gria	20
-影厅	jyds
-垃圾场	fffn	19
+影厅	jyds	10
+垃圾场	fffn	10
 十月一	fegg	20
 看完	rhpf	20
-花海	awit
+花海	awit	10
 摩博会	yfwf	20
-千牛	tfrh
+千牛	tfrh	10
 回购	lkmq	20
 炸毛	ottf	20
 内网	mwmq	20
-自由落体	tmaw
+自由落体	tmaw	10
 钻头	qhud	20
-单缸	ujrm
-双缸	ccrm
+单缸	ujrm	10
+双缸	ccrm	10
 猎杀	qtqs	20
 尿点	nihk	20
 坏笑	fgtt	20
-进气	fjrn
-嗅盐	ktfh	35
-旱厕	jfdm
-实话说	pyyu
-无以言表	fnyg
-防空警报	bpar
-八爪鱼	wrqg
+进气	fjrn	10
+嗅盐	ktfh	30
+旱厕	jfdm	10
+实话说	pyyu	10
+无以言表	fnyg	10
+防空警报	bpar	10
+八爪鱼	wrqg	10
 朗姆酒	yvis	20
-搔首弄姿	rugu
-准驾	uwlk
-完完全全	ppww
+搔首弄姿	rugu	10
+准驾	uwlk	10
+完完全全	ppww	10
 牛肉干	rmfg	20
-砂轮片	dlth
+砂轮片	dlth	10
 受得了	etbn	20
 录音笔	vutt	20
 讲价	yfww	30
 骨传导	mwnf	20
-增驾	fulk
+增驾	fulk	10
 恶补	gopu	20
 黑色素	lqgx	20
-备用机	tesm
-握持	rnrf
-淤青	iyge
-带货	gkwx
-返佣	rcwe
-悬赏带货	eigw
-置物	lftr
+备用机	tesm	10
+握持	rnrf	10
+淤青	iyge	10
+带货	gkwx	10
+返佣	rcwe	10
+悬赏带货	eigw	10
+置物	lftr	10
 礼盒	pywg	20
 座充	ywyc	40
-安安静静	ppgg
-返厂	rcdg
-燃气灶	orof
+安安静静	ppgg	10
+返厂	rcdg	10
+燃气灶	orof	10
 得亏	tjfn	20
-燃油车	oilg
+燃油车	oilg	10
 德克士	tdfg	40
 暖气费	jrxj	40
-无事	fqgk	15
-有可能	dsce
-闲来	usgo	15
+无事	fqgk	10
+有可能	dsce	10
+闲来	usgo	10
 闲来无事	ugfg	30
-树莓	scat
-树莓派	sair
-增速	fugk
-测速	imgk
-钉子户	qbyn
-樟子松	sbsw
-凡尔赛	mqpf
-董监高	ajym
-西安事变	spgy
-越来越多	fgfq
-续命	xfwg
-奈斯	dfad
-大宝	ddpg
-脑残	eygq
-没见过世面的样子	imfb
-空气炸锅	proq
-美工刀	uavn
-秋裤	topu
-转接头	lrud
-羊毛	udtf
-进销存	fqdh
-野路	jfkh
-体感	wsdg
-袭警	dxaq
+树莓	scat	10
+树莓派	sair	10
+增速	fugk	10
+测速	imgk	10
+钉子户	qbyn	10
+樟子松	sbsw	10
+凡尔赛	mqpf	10
+董监高	ajym	10
+西安事变	spgy	10
+越来越多	fgfq	10
+续命	xfwg	10
+奈斯	dfad	10
+大宝	ddpg	10
+脑残	eygq	10
+没见过世面的样子	imfb	10
+空气炸锅	proq	10
+美工刀	uavn	10
+秋裤	topu	10
+转接头	lrud	10
+羊毛	udtf	10
+进销存	fqdh	10
+野路	jfkh	10
+体感	wsdg	10
+袭警	dxaq	10
 UP主	upyg	20
-一带一路	gggk
+一带一路	gggk	10
 刚刚好	mmvb	20
 角标	qesf	20
-如新	vkus
-房梁	yniv
+如新	vkus	10
+房梁	yniv	10
 算了	thbn	20
-无码	fqdc
+无码	fqdc	10
 凑热闹	uruy	20
-交通工具	ucah
-吃瓜	ktrc
-静息	geth
-私生子	ttbb
+交通工具	ucah	10
+吃瓜	ktrc	10
+静息	geth	10
+私生子	ttbb	10
 来来来	gggo	20
-新家	uspe	12
-之多	ppqq
-之少	ppit
-挡风遮雨	rmyf
-遮风挡雨	ymrf
+新家	uspe	10
+之多	ppqq	10
+之少	ppit	10
+挡风遮雨	rmyf	10
+遮风挡雨	ymrf	10
 直说	fhyu	20
 泪点	ihhk	20
 加沙	lkii	20
-甚少	adit
-甚多	adqq
-法器	ifkk
-街车	tflg
-挂挡	rfri
-亮堂堂	yiip
-前胎	ueec
-后胎	rgec
+甚少	adit	10
+甚多	adqq	10
+法器	ifkk	10
+街车	tflg	10
+挂挡	rfri	10
+亮堂堂	yiip	10
+前胎	ueec	10
+后胎	rgec	10
 付款码	wfdc	20
 收款码	nfdc	20
 赛博	pffg	20
 普票	uosf	20
 专票	fnsf	20
 隆菲尔	baqi	20
-贝肯特	mhtr	5
-云平台	fgck
-八门神器	wupk
-杯垫	sgrv
+贝肯特	mhtr	10
+云平台	fgck	10
+八门神器	wupk	10
+杯垫	sgrv	10
 意想不到	usgg	20
 挺有	rtde	20
-膈应	egyi
-食草	wyaj
-折耳根	rbsv
+膈应	egyi	10
+食草	wyaj	10
+折耳根	rbsv	10
 没钱	imqg	20
 块钱	fnqg	20
-抖空竹	rptt
-空竹	pwtt
-刷到	nmgc
-拉不拉多	rgrq
-洛基	itad
-挡风被	rmpu
-逮虾户	vjyn
-两室一厅	gpgd
-自造词	ttyn
+抖空竹	rptt	10
+空竹	pwtt	10
+刷到	nmgc	10
+拉不拉多	rgrq	10
+洛基	itad	10
+挡风被	rmpu	10
+逮虾户	vjyn	10
+两室一厅	gpgd	10
+自造词	ttyn	10
 无从考究	fwfp	20
-叉号	cykg
-×	cykg
-日有所思	jdrl
-夜有所梦	ydrs
-日有所思，夜有所梦	jdrs
-打你	rswq
-别客气	kprn
-行政复议	tgty	5
-最毒	jbgx
-紧接着	jrud
-两声	gmfn
-进气口	frkk
-进气孔	frbn
-排气孔	rrbn
-快捷指令	nrrw
-金鸡奖	qcuq
-内衬	mwpu
+叉号	cykg	10
+日有所思	jdrl	10
+夜有所梦	ydrs	10
+日有所思，夜有所梦	jdrs	10
+打你	rswq	10
+别客气	kprn	10
+行政复议	tgty	10
+最毒	jbgx	10
+紧接着	jrud	10
+两声	gmfn	10
+进气口	frkk	10
+进气孔	frbn	10
+排气孔	rrbn	10
+快捷指令	nrrw	10
+金鸡奖	qcuq	10
+内衬	mwpu	10
 硬核	dgsy	30
 年味	rhkf	20
-烤红薯	oxal
-嘶吼	kakb
-雪圈	fvlu
-添衣	igye
-长毛	tatf
+烤红薯	oxal	10
+嘶吼	kakb	10
+雪圈	fvlu	10
+添衣	igye	10
+长毛	tatf	10
 子非鱼	bdqg	20
 bilibili	bili	20
 帮你	dtwq	20
-氧气管	rrtp
+氧气管	rrtp	10
 请讲	ygyf	40
-外链	qhql
-挂绳	rfxk
-毫不相关	ygsu
-口鼻	kkth	12
+外链	qhql	10
+挂绳	rfxk	10
+毫不相关	ygsu	10
+口鼻	kkth	10
 地暖	fbje	20
 网约车	mxlg	20
 碎碎平安	ddgp	20
 尾椎	ntsw	20
-劫机	fcsm	5
-包养	qnud	12
+劫机	fcsm	10
+包养	qnud	10
 归属感	jndg	20
 山贼	mmma	20
 挺香	rttj	20
 包夜	qnyw	20
 帮抢	dtrw	20
 划走	ajfh	20
-午觉	tfip	5
+午觉	tfip	10
 不服不行	gegt	20
 异地恋	nfyo	20
 凉白开	urga	20
-全尸	wgnn	25
-溜冰场	iufn	25
-脑脊液	eiiy
+全尸	wgnn	20
+溜冰场	iufn	20
+脑脊液	eiiy	10
 三无	dgfq	20
-空行	pwtf	12
-刚需	mqfd
-咔咔	khkh	25
-拦截器	rfkk
-德行	tftf	35
+空行	pwtf	10
+刚需	mqfd	10
+咔咔	khkh	20
+拦截器	rfkk	10
+德行	tftf	30
 大贸	ddqy	20
 神通	pyce	20
 心眼子	nhbb	20
@@ -916,23 +569,23 @@ bilibili	bili	20
 云闪付	fuwf	20
 雨夹雪	fgfv	20
 准新车	uulg	20
-倍焦	wuwy
-物联	trbu
-数字钱包	opqq
-饼状图	qult
-数字人民币	opwt
-积碳	tkdm
-年终奖	rxuq
-拆了东墙补西墙	rbaf
-网贷	mqwa
-国际化	lbwx
-紧致	jcgc
+倍焦	wuwy	10
+物联	trbu	10
+数字钱包	opqq	10
+饼状图	qult	10
+数字人民币	opwt	10
+积碳	tkdm	10
+年终奖	rxuq	10
+拆了东墙补西墙	rbaf	10
+网贷	mqwa	10
+国际化	lbwx	10
+紧致	jcgc	10
 阶乘	bwtu	20
 家门口	pukk	20
 逛逛	qtqt	20
 看出来	rbgo	20
 脱敏	eutx	20
-白狐	白狐	5
+白狐	rqqr	10
 吕子乔	kbtd	20
 单身狗	utqt	20
 学学	ipip	20
@@ -941,71 +594,71 @@ bilibili	bili	20
 小狗	ihqt	30
 一本	ggsg	20
 拼单	ruuj	10
-结构体	xsws
-磕磕碰碰	dddd	25
-广发	yynt	5
-倍率	wuyx	5
+结构体	xsws	10
+磕磕碰碰	dddd	20
+广发	yynt	10
+倍率	wuyx	10
 单片机	utsm	20
-跨年	khrh	25
-隔夜菜	byae
-致深	gcip
-青青子衿	ggbp
-青青子衿，悠悠我心	ggbp
-聋哑人	dkww
-感染力	dilt
+跨年	khrh	20
+隔夜菜	byae	10
+致深	gcip	10
+青青子衿	ggbp	10
+青青子衿，悠悠我心	ggbp	10
+聋哑人	dkww	10
+感染力	dilt	10
 西蓝花	saaw	10
 土豆丝	fgxx	10
 蒜苔	afac	20
 蒜薹	afaf	20
 蒜苗	afal	20
-撞衫	rupu
-创作者	wwft	15
+撞衫	rupu	10
+创作者	wwft	10
 跑酷	khsg	50
-拿破仑	wdwx
-载具	fahw
-好骑	vbcd
-墨水屏	linu
+拿破仑	wdwx	10
+载具	fahw	10
+好骑	vbcd	10
+墨水屏	linu	10
 后盖	rgug	20
 后壳	rgfp	20
 维保	xwwk	30
-稀奇古怪	tddn	19
-观战	cmhk
-老登	ftwg
-直尺	fhny
-里外	jfqh
-钢化膜	qwea
-毁天灭地	eggf
-梦醒	sssg
-字序	pbyc
+稀奇古怪	tddn	10
+观战	cmhk	10
+老登	ftwg	10
+直尺	fhny	10
+里外	jfqh	10
+钢化膜	qwea	10
+毁天灭地	eggf	10
+梦醒	sssg	10
+字序	pbyc	10
 先到先得	tgtt	20
-软链接	lqru	25
-一回生	gltg
-二回熟	flyb
+软链接	lqru	20
+一回生	gltg	10
+二回熟	flyb	10
 点餐	hkhq	20
 花袄	awpu	20
 二哥	fgsk	20
-回关	lkud	15
+回关	lkud	10
 互关	gxud	20
-进群	fjvt
+进群	fjvt	10
 停运	wyfc	20
 共享单车	ayul	20
 裤裆	pupu	20
 文艺复兴	yati	20
 写错	pgqa	20
-德华	tfwx
-懂哥	nask
-小拇指	irrx
-调校	ymsu
-原来如此	dgvh
-键面	qvdm
-双面胶	cdeu
-把件儿	rwqt
-把件	rcwr
-新买	usnu
-三件套	dwdd
-小浪底	iiyq
-金士顿	qfgb
-冲锋衣	uqye
+德华	tfwx	10
+懂哥	nask	10
+小拇指	irrx	10
+调校	ymsu	10
+原来如此	dgvh	10
+键面	qvdm	10
+双面胶	cdeu	10
+把件儿	rwqt	10
+把件	rcwr	10
+新买	usnu	10
+三件套	dwdd	10
+小浪底	iiyq	10
+金士顿	qfgb	10
+冲锋衣	uqye	10
 孰轻孰重	ylyt	20
 小年	ihrh	20
 车重	lgtg	20
@@ -1017,308 +670,303 @@ bilibili	bili	20
 对他	cfwb	20
 对她	cfvb	20
 游标卡尺	ishn	20
-补铁	puqr
+补铁	puqr	10
 爆表	ojge	20
-定速巡航	pgvt
+定速巡航	pgvt	10
 尾流	ntiy	20
 锐度	quya	20
-看剧	rhnd
-快进	nnfj
-快退	nnve
-文件管理器	ywtk
-亮屏	ypnu
+看剧	rhnd	10
+快进	nnfj	10
+快退	nnve	10
+文件管理器	ywtk	10
+亮屏	ypnu	10
 扬声器	rfkk	20
-黑丝	lfxx
-唬人	khww	15
+黑丝	lfxx	10
+唬人	khww	10
 共情	awng	20
-海盗船	iute
+海盗船	iute	10
 助记	egyn	20
-⎵	pwst	10
-　	pwst
-师出同门	jbmu
-卧牛山	armm
+师出同门	jbmu	10
+卧牛山	armm	10
 单行道	utut	30
-现学现卖	gigf	15
-掌机	ipsm
+现学现卖	gigf	10
+掌机	ipsm	10
 低功耗	wadi	20
-双模	ccsa
-等不及了	tgeb
+双模	ccsa	10
+等不及了	tgeb	10
 排线	rdxg	20
-王炸	ggot
-用户组	eyxe
-无人能敌	fwct
-地瓜干	frfg
-段位	wdwu	15
-复用	tjet
-取用	bcet
-一股脑	geey
-第一人称	tgwt	12
-第三人称	tdwt
-解绑	qexd
-子网掩码	bmrd
-摆件	rlwr
-除冰	bwui
+王炸	ggot	10
+用户组	eyxe	10
+无人能敌	fwct	10
+地瓜干	frfg	10
+段位	wdwu	10
+复用	tjet	10
+取用	bcet	10
+一股脑	geey	10
+第一人称	tgwt	10
+第三人称	tdwt	10
+解绑	qexd	10
+子网掩码	bmrd	10
+摆件	rlwr	10
+除冰	bwui	10
 新生儿	utqt	10
-夏雨荷	dfaw
-偷税漏税	wtit
-博眼球	fhgf
-货拉拉	wrru
-小浪底水库	iiyy
-毛绒	tfxa
+夏雨荷	dfaw	10
+偷税漏税	wtit	10
+博眼球	fhgf	10
+货拉拉	wrru	10
+小浪底水库	iiyy	10
+毛绒	tfxa	10
 遛弯儿	qyqt	20
 踏春	khdw	20
-横纵比	sxxx
-水豚	iiee
-蹭流量	kijg
-没必要	insv
-动不动	fgfc
-后槽牙	rsah
-百思不得其解	dlgq
+横纵比	sxxx	10
+水豚	iiee	10
+蹭流量	kijg	10
+没必要	insv	10
+动不动	fgfc	10
+后槽牙	rsah	10
+百思不得其解	dlgq	10
 本地化	sfwx	20
-莓粉	atow
-相比之下	sxpg
+莓粉	atow	10
+相比之下	sxpg	10
 内六	mwuy	20
-像极	wqse
+像极	wqse	10
 慢动作	nfwt	20
 老丈人	fdww	30
 娘炮	vyoq	30
-爬楼	rhso
+爬楼	rhso	10
 挺大	rtdd	20
-原路返回	dkrl
+原路返回	dkrl	10
 强身健体	xtww	20
-倒垃圾	wffe
-车内	lgmw	15
-夏初	dhpu
-野山	jfmm
-自建房	tvyn
-测距仪	ikwy
-叫停	knwy	35
-全键盘	wqte	25
+倒垃圾	wffe	10
+车内	lgmw	10
+夏初	dhpu	10
+野山	jfmm	10
+自建房	tvyn	10
+测距仪	ikwy	10
+叫停	knwy	30
+全键盘	wqte	20
 可不可以	sgsn	20
 时间线	juxg	20
 小脑	ihey	20
 过山车	fmlg	20
 单人床	uwys	20
-短视频	tphi
-电子表	jbge
-值当	wfiv
-晒水袋	jiwa
-忙慌	nyna	15
-着急忙慌	uqnn	15
-刺挠	gmra
+短视频	tphi	10
+电子表	jbge	10
+值当	wfiv	10
+晒水袋	jiwa	10
+忙慌	nyna	10
+着急忙慌	uqnn	10
+刺挠	gmra	10
 除噪	bwkk	20
-顶格	sdst
-族谱	ytyu
+顶格	sdst	10
+族谱	ytyu	10
 灵魂出窍	vfbp	20
-呆萌	ksaj
-总览	ukjt
+呆萌	ksaj	10
+总览	ukjt	10
 未读	fiyf	20
 已读	nnyf	20
 折返	rrrc	20
-搞不懂	rgna
-老是	ftjg
+搞不懂	rgna	10
+老是	ftjg	10
 白叫	rrkn	20
 十月怀胎	fene	20
 肘子	efbb	20
-电饼铛	jqqi
-倒放	wgyt
-补帧	pumh
+电饼铛	jqqi	10
+倒放	wgyt	10
+补帧	pumh	10
 回看	lkrh	20
 街巷	tfaw	20
-刷碗	nmdp
+刷碗	nmdp	10
 大图	ddlt	20
-掉渣饼	riqn	15
-雅黑	ahlf
-续期	xfad
-豆浆机	gusm
+掉渣饼	riqn	10
+雅黑	ahlf	10
+续期	xfad	10
+豆浆机	gusm	10
 开胶	gaeu	20
-天梯图	gslt
-人保	wwwk
-闪屏	uwnu
-阅读器	uykk
+天梯图	gslt	10
+人保	wwwk	10
+闪屏	uwnu	10
+阅读器	uykk	10
 轨迹球	lygf	30
 菌群	alvt	30
-标配	sfsg
-线稿	xgty
-线框	xgsa
-高数	ymov
-常伴	ipwu
-色彩平衡	qegt
-色阶	qcbw
-班得瑞	gtgm
-电蚊拍	jjrr
-剁手	msrt
-入坑	tyfy
-入局	tynn
-闪迪	uwmp
+标配	sfsg	10
+线稿	xgty	10
+线框	xgsa	10
+高数	ymov	10
+常伴	ipwu	10
+色彩平衡	qegt	10
+色阶	qcbw	10
+班得瑞	gtgm	10
+电蚊拍	jjrr	10
+剁手	msrt	10
+入坑	tyfy	10
+入局	tynn	10
+闪迪	uwmp	10
 走走	fhfh	20
 把子肉	rbmw	20
-开箱	gats
-童话镇	uyqf
+开箱	gats	10
+童话镇	uyqf	10
 不得不说	gtgy	20
 登月	wgee	20
 瀑布流	idiy	30
-小姑父	ivwq
-脑梗	eysg
+小姑父	ivwq	10
+脑梗	eysg	10
 取票	bcsf	20
 再议	gmyy	20
 肩带	yngk	20
 环形山	ggmm	20
-数字尾巴	opnc
-墨刀	lfvn
+数字尾巴	opnc	10
+墨刀	lfvn	10
 个例	whwg	20
 歌单	skuj	20
-光华大道	iwdu
-表情包	gnqn
-免签	qktw
-院区	bpaq
+光华大道	iwdu	10
+表情包	gnqn	10
+免签	qktw	10
+院区	bpaq	10
 凸起	hgfh	30
-灯珠	osgr
-安防	pvby
+灯珠	osgr	10
+安防	pvby	10
 选择困难症	trlu	20
 借还	wagi	20
-已出	nnbm
+已出	nnbm	10
 驴唇不对马嘴	cdgk	20
-洗面奶	idve
+洗面奶	idve	10
 黑不溜秋	lgit	20
 平衡车	gtlg	20
-盲道	ynut
-折纸	rrxq
-氢气	rnrn	25
-干锅	fgqk
+盲道	ynut	10
+折纸	rrxq	10
+氢气	rnrn	20
+干锅	fgqk	10
 划动	ajfc	20
-续租	xfte
-蹊跷	khkh	25
-永无	ynfq	5
+续租	xfte	10
+蹊跷	khkh	20
+永无	ynfq	10
 伤情	wtng	20
 金刚狼	qmqt	20
 迭代	rwwa	20
-中国人	klww
+中国人	klww	10
 圆心	lkny	20
-追兵	wnrg	5
-两截	gmfa
-测点	imhk
-过过瘾	ffub
-辅助线	lexg
+追兵	wnrg	10
+两截	gmfa	10
+测点	imhk	10
+过过瘾	ffub	10
+辅助线	lexg	10
 速干	gkfg	20
-°	qeya
-°	yaci
 参考线	cfxg	20
-蛋仔	nhwb
-团圆饭	llqn
-减速慢行	ugnt
-指套	rxdd
-甘蓝菜	aaae
+蛋仔	nhwb	10
+团圆饭	llqn	10
+减速慢行	ugnt	10
+指套	rxdd	10
+甘蓝菜	aaae	10
 刺鼻	gmth	20
-汗液	ifiy	45
-出息	bmth	15
+汗液	ifiy	40
+出息	bmth	10
 抱死	rqgq	20
-缓动	xefc	15
-幸福感	fpdg
-大美女	duvv
-死要面子活受罪	gsdl
-残影	gqjy
-侧脸	wmew
-偏食	wywy	55
-遮光罩	yilh
-奇了怪了	dbnb
-站酷	uhsg
-虫洞	jhim
+缓动	xefc	10
+幸福感	fpdg	10
+大美女	duvv	10
+死要面子活受罪	gsdl	10
+残影	gqjy	10
+侧脸	wmew	10
+偏食	wywy	50
+遮光罩	yilh	10
+奇了怪了	dbnb	10
+站酷	uhsg	10
+虫洞	jhim	10
 久病成医	quda	30
-度蜜月	ypee
+度蜜月	ypee	10
 任一	wtgg	20
-转继	lfxo
-不明觉厉	gjid
-占有欲	hdww
-事已至此	gngh
-糟心	ogny
-许愿池	ydib
-包租婆	qtih	15
-奇痒无比	dufx
-波特率	ityx
+转继	lfxo	10
+不明觉厉	gjid	10
+占有欲	hdww	10
+事已至此	gngh	10
+糟心	ogny	10
+许愿池	ydib	10
+包租婆	qtih	10
+奇痒无比	dufx	10
+波特率	ityx	10
 磨砂	ysdi	20
 彩蛋	esnh	20
-家暴	peja
+家暴	peja	10
 学到	ipgc	20
 瞧瞧	hwhw	20
-噢哟	ktkx
-哦哟	ktkx
-奖池	uqib
+噢哟	ktkx	10
+哦哟	ktkx	10
+奖池	uqib	10
 灵动岛	vfqy	20
 匝道	amut	20
 爸妈	wqvc	20
 武大郎	gdyv	20
-人贩子	wmbb
-先天性	tgnt
-一眼万年	ghdr
-社恐	pyam
-工位	aawu
-白噪音	rkuj
-有图有真相	dlds
-狗头	qtud	25
+人贩子	wmbb	10
+先天性	tgnt	10
+一眼万年	ghdr	10
+社恐	pyam	10
+工位	aawu	10
+白噪音	rkuj	10
+有图有真相	dlds	10
+狗头	qtud	20
 口嗨	kkki	20
 抠搜	rarv	20
 高光	ymiq	20
 沙棘	iigm	20
 大一	ddgg	30
-大二	ddfg	15
+大二	ddfg	10
 大三	dddg	30
-大四	ddlh	30
 咪咪	koko	20
 学前班	iugy	20
 好长	vbta	20
-龙葵	dxaw
+龙葵	dxaw	10
 一串	ggkk	20
 弟弟妹妹	uuvv	20
 仙人掌	wwip	30
-离家出走	ypbf
-远房	fqyn	15
-溏沽	iyid	5
+离家出走	ypbf	10
+远房	fqyn	10
+溏沽	iyid	10
 足金	khqq	20
-下播	ghrt	5
-备机	tlsm
-涂装	iwuf
-谢尔比	yqxx
-金价	qqww
-悄悄话	nnyt
-领养	wyud	25
-福利院	ptbp	25
-指手画脚	rrge	25
-一文不值	gygw	25
-房贷	ynwa	25
-里屋	jfng
-解闷	qeun	5
+下播	ghrt	10
+备机	tlsm	10
+涂装	iwuf	10
+谢尔比	yqxx	10
+金价	qqww	10
+悄悄话	nnyt	10
+领养	wyud	20
+福利院	ptbp	20
+指手画脚	rrge	20
+一文不值	gygw	20
+房贷	ynwa	20
+里屋	jfng	10
+解闷	qeun	10
 抠鼻	rath	20
 呲牙	khah	50
-优衣库	wyyl	5
-下垂	ghtg	5
+优衣库	wyyl	10
+下垂	ghtg	10
 改签	nttw	20
 房费	ynxj	20
 行李箱	tsts	20
-鼻毛	thtf	5
+鼻毛	thtf	10
 脖套	efdd	20
-酱香饼	utqn
+酱香饼	utqn	10
 桔黄	sfam	20
-领口	wykk	5
-哪张	kvxt
-爱爱	epep
-壁咚	nkkt
-有意思	duln
+领口	wykk	10
+哪张	kvxt	10
+爱爱	epep	10
+壁咚	nkkt	10
+有意思	duln	10
 叹号	kckg	20
 顺滑	kdim	20
 锈迹斑斑	qygg	20
-锈迹	qtyo	15
-组态	xedy
+锈迹	qtyo	10
+组态	xedy	10
 坐地起价	wffw	20
-发饰	vqn
+发饰	vqn	10
 自重力	ttlt	20
-贱兮兮	mwwg	15
-声光报警	fira	15
-导电胶	njeu
-端茶送水	uaui
-氧传感器	rwdk
-打金店	rqyh
-打金	rsqq
+贱兮兮	mwwg	10
+声光报警	fira	10
+导电胶	njeu	10
+端茶送水	uaui	10
+氧传感器	rwdk	10
+打金店	rqyh	10
+打金	rsqq	10
 金玉满堂	qgii	20
 银价	qvww	20
 噪点	kkhk	20
@@ -1326,729 +974,298 @@ bilibili	bili	20
 钯金	qcqq	20
 宾利	prtj	20
 耐造	dmtf	20
-乖乖	tftf	45
-拼多多	rqqq
+乖乖	tftf	40
+拼多多	rqqq	10
 等不及	tgey	20
-临额	jtpt
-老不死	fggq	15
-捂嘴	rgkh	15
-山航	mmte
+临额	jtpt	10
+老不死	fggq	10
+捂嘴	rgkh	10
+山航	mmte	10
 刮刮乐	ttqi	20
-停车费	wlxj
-征信	tgwy
-与此同时	ghmj	15
-限免	bvqk
-扭扭捏捏	rrrr	12
-辣条	ugts
-霸凌	fauf
-校园霸凌	slfu
-空滤	pwih
+停车费	wlxj	10
+征信	tgwy	10
+与此同时	ghmj	10
+限免	bvqk	10
+扭扭捏捏	rrrr	10
+辣条	ugts	10
+霸凌	fauf	10
+校园霸凌	slfu	10
+空滤	pwih	10
 豆包	gkqn	20
-头孢	udbq
-散点图	ahlt
+头孢	udbq	10
+散点图	ahlt	10
 散点	aehk	20
-发信息	nwth
+发信息	nwth	10
 大观园	dclf	20
 几家	mtpe	20
 圣诞老人	cyfw	20
-蹲起	khfh	25
-攒钱	rtqg
+蹲起	khfh	20
+攒钱	rtqg	10
 播放列表	rygg	30
 套壳	ddfp	20
-代付	wawf
+代付	wawf	10
 亲情卡	unhh	20
-荆轲刺秦	algd
-喜马拉雅	fcra
-碳钢	dmqm
+荆轲刺秦	algd	10
+喜马拉雅	fcra	10
+碳钢	dmqm	10
 水果刀	ijvn	30
-腰椎间盘	esut
-腰间盘	eute
-背刺	uxgm
+腰椎间盘	esut	10
+腰间盘	eute	10
+背刺	uxgm	10
 谈婚论嫁	yvyv	20
 布洛芬	diaw	20
-封禁	ffss
-习近平	nrgu
+封禁	ffss	10
+习近平	nrgu	10
 原厂	drdg	20
-牛血	rhtl
+牛血	rhtl	10
 人畜无害	wyfp	20
 亲力亲为	uluy	20
-人潮人海	wiwi
-金手指	qrrx
-窜天猴	pgqt
-例句	wgqk	15
-地库	fbyl
+人潮人海	wiwi	10
+金手指	qrrx	10
+窜天猴	pgqt	10
+例句	wgqk	10
+地库	fbyl	10
 追焦	wnwy	20
-横版	sath	15
-声浪	fniy
-颗粒度	joya
-白加黑	rllf
-除胶剂	beyj
-此话怎讲	hyty
-起泡酒	fiis
+横版	sath	10
+声浪	fniy	10
+颗粒度	joya	10
+白加黑	rllf	10
+除胶剂	beyj	10
+此话怎讲	hyty	10
+起泡酒	fiis	10
 医美	atug	20
-渐入佳境	itwf	15
+渐入佳境	itwf	10
 桥洞	stim	20
 辅食	lgwy	20
-格洛克	sidq
+格洛克	sidq	10
 街角	tfqe	20
 从业者	woft	20
 气瓶	rnua	20
-第一视角	tgpq
-防晒衣	bjye
-初速	pugk
-水电气暖	ijrj
-气暖	rnje
-氰化物	rwtr
-富含	pgwy
-维C	xwc
-核辐射	sltm
+第一视角	tgpq	10
+防晒衣	bjye	10
+初速	pugk	10
+水电气暖	ijrj	10
+气暖	rnje	10
+氰化物	rwtr	10
+富含	pgwy	10
+维C	xwc	10
+核辐射	sltm	10
 击碎	fmdy	20
-涵道	ibut
+涵道	ibut	10
 花痴	awut	40
 手把件	rrwr	40
 国密	lgpn	40
 盲猜	ynqt	20
-民宿	napw
+民宿	napw	10
 忽隐忽现	qbqg	20
 美甲	uglh	20
 必胜客	nept	20
 肉夹馍	mgqn	20
-驴肉	cymw
-击杀	fmqs
-巴雷特	cftr
+驴肉	cymw	10
+击杀	fmqs	10
+巴雷特	cftr	10
 单兵	ujrg	20
 慌慌忙忙	nnnn	30
 副卡	gkhh	20
 主副卡	yghh	20
 代驾	walk	20
-鬼门关	ruud
-排气管	rrtp
-启停	ynwy	35
-微焦	tmwy
-生料带	togk
-沪上阿姨	ihbv
+鬼门关	ruud	10
+排气管	rrtp	10
+启停	ynwy	30
+微焦	tmwy	10
+生料带	togk	10
+沪上阿姨	ihbv	10
 蛋黄派	nair	20
-拓扑图	rrlt
-哗哗	kwkw
-紫外	hxqh
-肉鸽	mwwg
-蒸面	abdm
+拓扑图	rrlt	10
+哗哗	kwkw	10
+紫外	hxqh	10
+肉鸽	mwwg	10
+蒸面	abdm	10
 柚子	smbb	20
-天差地别	gufk
-违和感	ftdg	25
-结结实实	xxpp
-服务端	etum
-挖耳勺	rbqy
-复合弓	twxn
-锅包肉	qqmw
-回锅肉	lqmw
-磨皮	yshc
+天差地别	gufk	10
+违和感	ftdg	20
+结结实实	xxpp	10
+服务端	etum	10
+挖耳勺	rbqy	10
+复合弓	twxn	10
+锅包肉	qqmw	10
+回锅肉	lqmw	10
+磨皮	yshc	10
 糖葫芦	oaay	20
-灵动	vofc
-干脆面	fedm
-老胖	fteu
-油壶	imfp
-代金券	wqud
-拖影	rtjy
-二氧化硫	frwd
-谷雨	wwfg
+灵动	vofc	10
+干脆面	fedm	10
+老胖	fteu	10
+油壶	imfp	10
+代金券	wqud	10
+拖影	rtjy	10
+二氧化硫	frwd	10
+谷雨	wwfg	10
 兔笼	qktd	20
 泛光	itiq	20
 一分一秒	gwgt	20
-坎德拉	ftru
-氚管	rntp
-微弧	tmxr
-海底捞	iyra
+坎德拉	ftru	10
+氚管	rntp	10
+微弧	tmxr	10
+海底捞	iyra	10
 珍珠棉	ggsr	20
-主人	ygww	15
+主人	ygww	10
 愁云密布	tfpd	20
-枝桠	sfsg	5
-微动	tmfc
-断触	onqe
-隔挡	bgri	5
+枝桠	sfsg	10
+微动	tmfc	10
+断触	onqe	10
+隔挡	bgri	10
 音轨	ujlv	20
 一惊一乍	gngt	20
-打铁花	rqaw
-大概率	dsyx
+打铁花	rqaw	10
+大概率	dsyx	10
 打野	rsjf	20
-密保	pnwk
-遥控车	erlg
+密保	pnwk	10
+遥控车	erlg	10
 刮擦	tdrp	20
 卡死	hhgq	20
-领用	wyet
+领用	wyet	10
 可视化	spwx	30
 戒断	aaon	30
-跳帧	khmh	25
-千问	tfuk	25
-弹珠	xugr
-牛头	rhud
-半衰期	uyad
-狩猎	qtqt
-推重比	rtxx
-领夹麦	wggt
-领夹	wygu
-自适应	ttyi
-弹起	xufh
-口腔溃疡	keiu
-曲源	maid	18
-悬窗	egpw
-舟车劳累	tlal
-舟车	telg
-挂耳	rfbg
-乐库	qiyl
-比特率	xtyx
-版本号	tskg
-平齐	guyj
+跳帧	khmh	20
+千问	tfuk	20
+弹珠	xugr	10
+牛头	rhud	10
+半衰期	uyad	10
+狩猎	qtqt	10
+推重比	rtxx	10
+领夹麦	wggt	10
+领夹	wygu	10
+自适应	ttyi	10
+弹起	xufh	10
+口腔溃疡	keiu	10
+曲源	maid	10
+悬窗	egpw	10
+舟车劳累	tlal	10
+舟车	telg	10
+挂耳	rfbg	10
+乐库	qiyl	10
+比特率	xtyx	10
+版本号	tskg	10
+平齐	guyj	10
 减速带	uggk	20
-曲库	mayl
+曲库	mayl	10
 摔车	rylg	20
-坝体	fmws
-麦地	gtfb
-冰箱贴	utmh
-生蚝	tgjt
-沙宣	iipg
+坝体	fmws	10
+麦地	gtfb	10
+冰箱贴	utmh	10
+生蚝	tgjt	10
+沙宣	iipg	10
 山竹	mmtt	20
-五笔码表助手	gtdr
+五笔码表助手	gtdr	10
 桥接	stru	20
-公钥	wcqe
-私钥	tcqe
-点阵屏	hbnu
+公钥	wcqe	10
+私钥	tcqe	10
+点阵屏	hbnu	10
 直方图	fylt	20
-知了猴	tbqt
-验孕棒	cesd
-验孕	cweb
-懒人沙发	nwin
-摩斯	ysad
-死不了	ggbn
-螨虫	jajh
+知了猴	tbqt	10
+验孕棒	cesd	10
+验孕	cweb	10
+懒人沙发	nwin	10
+摩斯	ysad	10
+死不了	ggbn	10
+螨虫	jajh	10
 宽高比	pyxx	20
 宽高	paym	20
-进度条	fyts
-百香果	dtjs
-家家悦	ppnu
+进度条	fyts	10
+百香果	dtjs	10
+家家悦	ppnu	10
 五花肉	gamw	20
 豆芛	gkav	20
-抽油烟机	rios
-油烟机	iosm
-早午	jhtf
-豆笋	gktv
+抽油烟机	rios	10
+油烟机	iosm	10
+早午	jhtf	10
+豆笋	gktv	10
 端点	umhk	20
 插针	rtqf	20
 顶边	sdlp	20
-纸飞机	xnsm
-双指	ccrx
+纸飞机	xnsm	10
+双指	ccrx	10
 比例尺	xwny	20
-游龙板	idsr
-活力板	ilsr
-陆冲板	busr
-上北下南	hugf
-香菇酱	tauq
-防丢	bytf
-震楼器	fskk
-回滞	lkig
-尘土飞扬	ifnr
-黑眼圈	lhlu
-绿化带	xwgk
-真机	fhsm
-超薄	fhai
-大车	ddlg
-圆点	lkhk
-
-青藤	geae
-
-## 品牌
-美特斯邦威	utad
-薛记炒货	ayow
-泰迅	dwnf
-五菱	ggaf
-小鹏汽车	ieil
-小鹏	ihee
-江小白	iirr
-果唯依	jkwy
-凯迪拉克	mmrd
-迪卡侬	mhwp
-超意兴	fuiw
-迈森兰	dsuf
-恒源祥	nipy
-赛羽	pfnn
-捷酷	rgsg
-海澜之家	iipp
-海澜	itiu
-千图	tflt
-华莱士	wafg
-舒尔	wfqi
-维迈通	xdce
-戴森	fass
-格力	stlt
-科大讯飞	tdyn
-圣豪	cfyp
-良品	yvkk
-罗德	lqtf
-满香都	itft
-喜家德	fptf
-徐志馍	tfqn
-海康	ityv
-安踏	pvkh	100
-塔斯汀	fais
-高驰	ymcb
-绿杰	xvso	20
-高通	ymce
-汉堡王	iwgg	20
-杜卡迪	shmp
-九牧王	vtgg
-万科	dntu
-鱼跃	qgkh
-薛记	awyn	30
-沁牧园	itlf
-丹尼斯	mnad	20
-贝尔金	mqqq
-华强北	wxux	20
-两面针	gdqf
-安慕希	paqd
-拓竹	rdtt	15
-钱江	qgia	20
-卡赫	hhfo
-赛腾	pfeu	20
-云腾	fceu
-斯莫格	aast
-玛赤佩	gfwm	20
-斯缇诗	axyf	20
-喵喵机	kksm
-无印良品	fqyk	10
-炫迈	oydn
-牧田	trll
-纽曼	xnjl
-清华紫光	iwhi	5
-老蛙	ftjf	20
-鹿岛	ynqy
-锐孚	queb
-雷明兔	fjqk	20
-奈特科尔	dttq
-山岛	mmqy
-贝斯博尔	mafq
-百诚	djyd
-南旗	fmyt
-杰士邦	sfdt
-布鲁克斯	dqda
-固特异	ltna
-乐图	qilt	18
-森海塞尔	sipq
-名创优品	qwwk	20
-盒马	wgcn
-蜜雪	pnfv
-零刻	fwyn	20
-畅网	jhmq
-英伟达	awdp
-铭凡	qqmy
-微雪	tmfv
-赵一呜	fgkq
-柏缇	srxj
-麦购	gtmq
-青援	gere
-香奈儿	tdqt
-迪奥	mptm
-
-## 医学
-微创	tmwb
-吊瓶	kmua
-打点滴	rhiu
-心梗	nysg
-肛周	eamf
-肛周炎	emoo
-肛瘘	eauo	20
-幽门螺旋杆菌	xuja
-静脉曲张	gemx
-曲张	maxt
-渐冻症	iuug	20
-
-## emoji动物
-🐶	qtqk		狗
-🐱	qtal		猫
-🐭	vnu		鼠
-🐠	qgf		鱼
-🐯	ftha		虎
-🦖	amdx		恐龙
-🐞	jsjh		螵虫
-🐙	ujqg		章鱼
-🐔	wccq		公鸡
-🦃	oocq		火鸡
-🐑	xrud		绵羊
-🐬	itee		海豚
-🐘	ddqj		大象
-🦎	nkha		壁虎
-🦌	ynj		鹿
-🐵	qtbb		猴子
-🐺	qty		狼
-🦉	quyw		猫头鹰
-🐳	qgqg		鲸鱼
-🐛	ttjh		毛毛虫
-🐜	jcjy		蚂蚁
-🦇	jyjg		蝙蝠
-🦕	amdx		恐龙
-🦒	tcyn		长颈鹿
-🕸	jjmq		蜘蛛网
-🦜	mmga		鹦鹉
-🐤	ihcq		小鸡
-🐡	isee		河豚
-🦞	dxjg		龙虾
-🦘	wavn		袋鼠
-🦙	udcp		羊驼
-🐪	ctcp		骆驼
-🦐	jghy		虾
-🐊	qgqg		鳄鱼
-🐲	dxn		龙
-🦓	gycn		斑马
-🦏	iscn		河马
-🦑	qnma		乌贼
-🦂	jjbb		蝎子
-🦛	iscn		河马
-🐏	xrud		绵羊
-🦈	iiqg		鲨鱼
-🦭	itee		海豹
-🐉	dxn		龙
-🦬	rhk		牛
-🦫	vnu		鼠
-🦩	mspt		丹顶鹤
-🦧	qtqt		猩猩
-🐆	eeqy		豹
-🦚	bniw		孔雀
-🐻‍❄️	ceqt		熊猫
-🦢	trng		鹅
-🐋	qgqg		鲸鱼
-🦦	scng		树懒
-🐈‍⬛	qtal		猫
-🐚	itjl		海螺
-🏇🏻	pfnc		赛马
-🐢	qnqj		乌龟
-🦆	lqbb		鸭子
-🕊	wgbb		鸽子
-🦍	qtqt		猩猩
-🐐	mmud		山羊
-🦄	qqul		独角兽
-🦋	jdja		蝴蝶
-🐄	verh		奶牛
-🐮	rhk		牛
-🐕‍🦺	nydg		导盲犬
-🦮	qtqk		狗
-🐕	qtqk		狗
-🐹	vnu		鼠
-🐹	wbvn		仓鼠
-🐽	qtfj		猪
-🐷	qtfj		猪
-🙈	rddm		掩面
-🙈	rgew		捂脸
-🦔	gmqt		刺猬
-
-## emoji水果
-🍏	agjs		苹果
-🍎	agjs		苹果
-🍐	tjs		梨
-🍊	swbb		橙子
-🍋	spsa		柠檬
-🍌	tjaw		香蕉
-🍇	aqaq		葡萄
-🍓	ajat		草莓
-🫐	ajat		蓝莓
-🍈	kprc		哈密瓜
-🍒	smsi		樱桃
-🍑	sibb		桃子
-🥭	ayjs		芒果
-🍍	aial		菠萝
-🥥	sbbb		椰子
-🥝	qqsi		猕猴桃
-🍆	albb		茄子
-🥑	rijs		牛油果
-🥦	suaw		西兰花
-🥦	aeaw		菜花
-🥬	imae		油菜
-🥒	amrc		黄瓜
-🌶	ugsh		辣椒
-🫑	aesu		菜椒
-🌽	gyoy		玉米
-🥕	dahh		胡萝卜
-🧄	ddaf		大蒜
-🧄	afi		蒜
-🧅	iuaq		洋葱
-🥔	ffgk		土豆
-🍠	xaal		红薯
-🍠	fbrc		地瓜
-🥚	cqnh		鸡蛋
-🍗	cqev		鸡腿
-🍭	ssoy		棒棒糖
-🥢	tnbb		筷子
-🍺	kris		啤酒
-🍻	kris		啤酒
-🥂	kjis		啤酒
-🥂	kjis		干杯
-🥮	eeqn		月饼
-
-## emoji运动
-⚽️	khgf		足球
-🏀	tjgf		篮球
-🏈	ssgf		橄榄球
-⚾️	sdgf		棒球
-🥎	sdgf		棒球
-🎾	mqgf		网球
-🏐	rdgf		排球
-🏉	ssgf		橄榄球
-🥏	nute		飞盘
-🎱	ckgf		台球
-🏓	rrgf		乒乓球
-🏸	ntgf		羽毛球
-⛳️	yqfw		高尔夫
-🪁	mqtq		风筝
-🤿	ifii		潜水
-⛷	imfv		滑雪
-🎿	imfv		滑雪
-🏂	imfv		滑雪
-🏂	ujsr		单板
-🥌	uifp		冰壶
-⛸	imui		滑冰
-🛹	imsr		滑板
-🥊	udfm		拳击
-🥋	kuut		跆拳道
-🎮	iyca		游戏
-
-## emoji
-🙂	tmtt		微笑
-🙃	tmtt		微笑
-😆	ddtt		大笑
-😂	ttkk		笑哭
-🤣	ttkk		笑哭
-🥰	ep		爱
-🤩	kffg		哇
-🥶	dndn		尴尬
-🤗	tada		tada
-👍	xk		强
-👍	rhk		牛
-😭	ddkk		大哭
-🥳	ydpy		庆祝
-😎	tdgk		智囊
-😉	ryhv		挤眼
-😉	ryhv		眨眼
-😊	skep		可爱
-😏	klkl		嘿嘿
-😝	kftd		吐舌
-😛	kftd		吐舌
-😋	vbkt		好吃
-😚	usus		亲亲
-😘	epwq		爱你
-😗	usus		亲亲
-😙	usus		亲亲
-🤩	wow		wow
-😤	tgrn		生气
-😳	ks		呆
-😡	tgrn		生气
-🤬	kkww		骂人
-🤫	khag		嘘
-🤔	lnft		思考
-🤗	tada		tada
-🤗	wala		wala
-😓	ifh		汗
-🤮	tgug		生病
-🤒	ntoa		发烧
-🤧	thiu		鼻涕
-🤧	dgjh		感冒
-👽	qjww		外星人
-🤐	ufkh		闭嘴
-🥱	kwqw		哈欠
-🥱	lsbn		困了
-😴	htip		睡觉
-😪	htip		睡觉
-😪	htud		睡着
-💀	meme		骷髅
-💩	ococ		粑粑
-💩	wgwg		便便
-👻	rqc		鬼
-🙂	tmtt		微笑
-🙃	tmtt		微笑
-😆	ddtt		大笑
-😂	ttkk		笑哭
-🤣	ttkk		笑哭
-🥰	ep		爱
-🤩	kffg		哇
-🥶	dndn		尴尬
-🤗	tada		tada
-👍	xk		强
-👍	rhk		牛
-😭	ddkk		大哭
-🥳	ydpy		庆祝
-😎	tdgk		智囊
-😉	ryhv		挤眼
-😉	ryhv		眨眼
-😊	skep		可爱
-😏	klkl		嘿嘿
-😝	kftd		吐舌
-😛	kftd		吐舌
-😋	vbkt		好吃
-😚	usus		亲亲
-😘	epwq		爱你
-😗	usus		亲亲
-😙	usus		亲亲
-🤩	wow		wow
-😤	tgrn		生气
-😳	ks		呆
-😡	tgrn		生气
-🤬	kkww		骂人
-🤫	khag		嘘
-🤔	lnft		思考
-🤗	tada		tada
-🤗	wala		wala
-😓	ifh		汗
-🤮	tgug		生病
-🤒	ntoa		发烧
-🤧	thiu		鼻涕
-🤧	dgjh		感冒
-👽	qjww		外星人
-🤐	ufkh		闭嘴
-🥱	kwqw		哈欠
-🥱	lsbn		困了
-😴	htip		睡觉
-😪	htip		睡觉
-😪	htud		睡着
-💀	meme		骷髅
-💩	ococ		粑粑
-💩	wgwg		便便
-👻	rqc		鬼
-😈	ahgo		邪恶
-✌🏻	bbh		耶
-✌🏻	yeah		耶
-🤦🏻‍♂️	kdb		呃
-🙏🏻	pypy		祈祷
-⭐	ggjt		五星
-⭐	jtjt
-
-## 游戏名
-刺客信条	gpwt	100
-极品飞车	sknl
-塞尔达	pqdp
-英灵殿	avna
-双人成行	cwdt
-皇牌空战	rtph
-超级玛丽	fxgg
-球球大作战	ggdh
-库乐队	yqbw
-小小梦魇	iisd
-俄罗斯方块	wlaf
-双截龙	cfdx
-忍者神龟	vfpq
-兵蜂	rgjt	20
-沙罗曼蛇	iljj	20
-绝地求生	xfft	5
-红警	xaaq	20
-幻景	xnjy	5
-刺激战场	gihf
-
-## 三四叠字
-#众	cccc
-#厽	cccc
-#刕	cccc
-#㐂	cccc
-#孨	cccc
-#品	cccc
-#姦	cccc
-#森	cccc
-#歮	cccc
-#鑫	cccc
-#淼	cccc
-#尛	cccc
-#焱	cccc
-#垚	cccc
-#壵	cccc
-#惢	cccc
-#𡘙	cccc
-#猋	cccc
-#犇	cccc
-#掱	cccc
-#舙	cccc
-#晶	cccc
-#瞐	cccc
-#𤾩	cccc
-#皛	cccc
-#畾	cccc
-#磊	cccc
-#毳	cccc
-#鱻	cccc
-#驫	cccc
-#骉	cccc
-#羴	cccc
-#矗	cccc
-#䆐	cccc
-#飝	cccc
-#龘	cccc
-#麤	cccc
-#叕	cccc
+游龙板	idsr	10
+活力板	ilsr	10
+陆冲板	busr	10
+上北下南	hugf	10
+香菇酱	tauq	10
+防丢	bytf	10
+震楼器	fskk	10
+回滞	lkig	10
+尘土飞扬	ifnr	10
+黑眼圈	lhlu	10
+绿化带	xwgk	10
+真机	fhsm	10
+超薄	fhai	10
+大车	ddlg	10
+圆点	lkhk	10
+青藤	geae	10
 
 ## 软件开发
-伪类	wyod
-外键	qhqv
-数据源	orid
-闪退	uwve
-保活	wkit
-码流	dciy
-天地图	gflt
+伪类	wyod	10
+外键	qhqv	10
+数据源	orid	10
+闪退	uwve	10
+保活	wkit	10
+码流	dciy	10
+天地图	gflt	10
 
 ## 物联网
-通断	ceon
-动环	fcgg
-声光报警器	firk
-声光	fniq
-天诚	gdyd
-列头柜	gusa
-一体机	gwsm
-风机	mqsm
-恒湿机	nism
-烟感	oldg
-灯带	osgk
-密集架	pwlk
-机柜	smsa
-音柱	ujsy
-新风机	umsm
-漏水绳	iixk
-微模块	tsfn	100
-逆变器	uykk
-智图	tdlt
-暖通	jece
+通断	ceon	10
+动环	fcgg	10
+声光报警器	firk	10
+声光	fniq	10
+天诚	gdyd	10
+列头柜	gusa	10
+一体机	gwsm	10
+风机	mqsm	10
+恒湿机	nism	10
+烟感	oldg	10
+灯带	osgk	10
+密集架	pwlk	10
+机柜	smsa	10
+音柱	ujsy	10
+新风机	umsm	10
+漏水绳	iixk	10
+微模块	tsfn	50
+逆变器	uykk	10
+智图	tdlt	10
+暖通	jece	10
 
 ## 口语
-姐们	vewu	100
-姐们儿	vwqt
-爷们	wqwu
-爷们儿	wwqt
-装逼	ufgk
-
-## 特殊字符
-✓	qctf		勾选
-✓	cfkg		对号
-²	guyy
-³	uuyy
-Ω	aqvx
+姐们	vewu	50
+姐们儿	vwqt	10
+爷们	wqwu	10
+爷们儿	wwqt	10
+装逼	ufgk	10
 
 ## 建筑
-角磨机	qysm
+角磨机	qysm	10
 三角钢	dqqm	20
-红砖	xadf
-青砖	gedf
+红砖	xadf	10
+青砖	gedf	10
 
 ## 摄影
-定焦	pgwy
-全画幅	wgmh	14
+定焦	pgwy	10
+全画幅	wgmh	10
 半画幅	ugmh	20
-视景窗	pjpw
-套机	ddsm
-哈苏	kwal
+视景窗	pjpw	10
+套机	ddsm	10
+哈苏	kwal	10
 自提	thrj	20
 远焦	fqwg	20
-冷靴	uwaf
-热靴	rvaf	15
+冷靴	uwaf	10
+热靴	rvaf	10
 快拆	nnrr	20
-柔光罩	cilh
+柔光罩	cilh	10
 三脚架	delk	20
 柔光箱	cits	20
-长焦	tawy
+长焦	tawy	10
 
 ## 食品
-蒸饺	abqn
+蒸饺	abqn	10
 拌饭	ruqn	20
 苦菊	adaq	20
 沙拉酱	iruq	20
